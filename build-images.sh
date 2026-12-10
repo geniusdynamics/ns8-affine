@@ -54,7 +54,7 @@ buildah config --entrypoint=/ \
 	--label="org.nethserver.tcp-ports-demand=1" \
 	--label="org.nethserver.rootfull=0" \
     --label="org.nethserver.min-core=3.0.0" \
-	--label="org.nethserver.images=docker.io/pgvector/pgvector:pg18 ghcr.io/toeverything/affine:${APP_VERSION} library/redis:8.12.2" \
+	--label="org.nethserver.images=docker.io/pgvector/pgvector:pg18 ghcr.io/toeverything/affine:${APP_VERSION} docker.io/redis:8.12.2" \
 	"${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
